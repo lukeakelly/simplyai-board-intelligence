@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simplyai Board Intelligence Layer</title>
+  <link rel="stylesheet" href="styles.css?v=20260609-2">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" aria-label="Main navigation">
+      <div class="brand-block">
+        <div class="brand-mark">S</div>
+        <div>
+          <p class="eyebrow">Simplyai</p>
+          <h1>Board Intelligence Layer</h1>
+        </div>
+      </div>
+
+      <div class="demo-badge">Demo environment - synthetic data <span>Build 2026.06.09.2</span></div>
+
+      <nav class="nav-list" id="mainNav"></nav>
+
+      <label class="persona-picker">
+        <span>Persona</span>
+        <select id="personaSelect">
+          <option>Board Chair</option>
+          <option>CEO</option>
+          <option>COO</option>
+          <option>CFO</option>
+          <option>Non-Executive Director</option>
+          <option>Investor Observer</option>
+        </select>
+      </label>
+    </aside>
+
+    <main class="main-panel">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="screenKicker">Board Cockpit</p>
+          <h2 id="screenTitle">Board Cockpit</h2>
+        </div>
+        <div class="topbar-meta">
+          <span id="personaLabel">Board Chair view</span>
+          <span>Updated 08 Jun 2026, 08:30 AEST</span>
+        </div>
+      </header>
+
+      <section class="message-band">
+        <strong>Simplyai's Board Intelligence Layer turns governance from a quarterly review process into a real-time strategic advantage.</strong>
+        <span>Simplyai will operate one of Australia's first agentic board intelligence layers, where directors are supported by AI agents that continuously monitor growth, risk, customers, delivery, people and market dynamics.</span>
+      </section>
+
+      <div id="screenRoot" class="screen-root" aria-live="polite"></div>
+    </main>
+  </div>
+
+  <div class="drawer-backdrop" id="drawerBackdrop" hidden></div>
+  <aside class="side-drawer" id="sideDrawer" aria-hidden="true" aria-label="Detail drawer">
+    <button class="icon-button drawer-close" id="drawerClose" aria-label="Close detail drawer">x</button>
+    <div id="drawerContent"></div>
+  </aside>
+
+  <script src="script.js?v=20260609-2"></script>
+</body>
+</html>
